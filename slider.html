@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cognify Reviews</title>
+
+  <!-- Slick ki CSS files  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+
+  <style>
+    /* ---------- Page ---------- */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #ffffff;
+      color: #2a2a3a;
+    }
+    .slider-wrapper {
+      max-width: 1250px;
+      margin: 60px auto;
+      padding: 0 50px;
+    }
+
+    /* ---------- Heading ---------- */
+    .title { text-align: center; margin-bottom: 40px; }
+    .title h1 { margin: 0; font-size: 36px; }
+    .title p { margin: 8px 0 0; color: #666; }
+
+    /* ---------- Sab cards ki height barabar karne ke liye ---------- */
+    .my-slider .slick-track { display: flex !important; }
+    .my-slider .slick-slide { height: auto !important; }
+    .my-slider .slick-slide > div { height: 100%; padding: 0 10px; }
+
+    /* ---------- Card ---------- */
+    .card {
+      height: 100%;
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      padding: 18px;
+      background: #f5f6fa;
+      border: 1px solid #eceef3;
+      border-radius: 18px;
+    }
+
+    /* Review ka text */
+    .text {
+      flex: 1;
+      margin: 0 0 16px;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.5;
+      color: #4a4a5c;
+    }
+    .text strong { font-weight: bold; color: #2a2a3a; }
+
+    /* Neeche: picture, naam, kaam */
+    .person img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .person h4 { margin: 0 0 2px; font-size: 15px; }
+    .person span { font-size: 12px; color: #555; }
+
+    /* ---------- Arrows (left / right) ---------- */
+    .slick-prev:before, .slick-next:before { color: #333; }
+    .slick-prev { left: -40px; }
+    .slick-next { right: -40px; }
+  </style>
+</head>
+<body>
+
+  <div class="slider-wrapper">
+
+    <!-- Heading -->
+    <div class="title">
+      <h1>Cognify</h1>
+      <p>What our learners say about us</p>
+    </div>
+
+    <!-- Slider shuru -->
+    <div class="my-slider">
+
+      <!-- Review 1 -->
+      <div>
+        <div class="card">
+          <p class="text">Cognify made learning feel simple. I finished my first course in two weeks and <strong>actually understood everything.</strong></p>
+          <div class="person">
+            <img src="https://i.pravatar.cc/150?img=47" alt="Sara Ahmed">
+            <h4>Sara Ahmed</h4>
+            <span>University student</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div>
+        <div class="card">
+          <p class="text">The lessons are short and clear. I can learn after work and <strong>never feel overwhelmed.</strong></p>
+          <div class="person">
+            <img src="https://i.pravatar.cc/150?img=12" alt="Ali Khan">
+            <h4>Ali Khan</h4>
+            <span>Software developer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div>
+        <div class="card">
+          <p class="text">I learned skills I could use at my job right away. Cognify helped me <strong>get a better role</strong> in just three months.</p>
+          <div class="person">
+            <img src="https://i.pravatar.cc/150?img=33" alt="Usman Raza">
+            <h4>Usman Raza</h4>
+            <span>Project manager</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 4 -->
+      <div>
+        <div class="card">
+          <p class="text">As a teacher, I love the examples. My students enjoy practicing and <strong>ask for more lessons.</strong></p>
+          <div class="person">
+            <img src="https://i.pravatar.cc/150?img=5" alt="Hina Malik">
+            <h4>Hina Malik</h4>
+            <span>School teacher</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 5 -->
+      <div>
+        <div class="card">
+          <p class="text">I started my own small business after learning here. The tips are practical and <strong>easy to follow.</strong></p>
+          <div class="person">
+            <img src="https://i.pravatar.cc/150?img=15" alt="Bilal Hassan">
+            <h4>Bilal Hassan</h4>
+            <span>Business owner</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 6 -->
+      <div>
+        <div class="card">
+          <p class="text">Cognify works great on my phone. I practice on the bus and <strong>my confidence has grown a lot.</strong></p>
+          <div class="person">
+            <img src="https://i.pravatar.cc/150?img=44" alt="Ayesha Noor">
+            <h4>Ayesha Noor</h4>
+            <span>Freelance designer</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- Slider khatam -->
+
+  </div>
+
+  <!-- 1. jQuery (sab se pehle, Slick isi par chalta hai) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- 2. Slick ki JS file (min.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+  <!-- 3. Aap ki apni JS file (sab se aakhir mein) -->
+  <script src="script2.js"></script>
+
+</body>
+</html>

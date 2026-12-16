@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cognify Partners</title>
+
+  <!-- Slick ki CSS files (slider ka design) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+
+  <style>
+    /* ---------- Page ---------- */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f7f7;
+    }
+    .partners-section {
+      max-width: 1250px;
+      margin: 0 auto;
+      padding: 60px 30px;
+      text-align: center;
+    }
+
+    /* ---------- Heading ---------- */
+    .partners-section h2 {
+      margin: 0 0 50px;
+      font-size: 38px;
+      color: #1f3c88;
+    }
+
+    /* ---------- Logo box ---------- */
+    .partner-card {
+      height: 200px;
+      margin: 0 10px;           
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: #ffffff;
+      border: 1px solid #e6e6e6;
+    }
+    .partner-card img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    /* Zoom ke liye smooth animation */
+.partner-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Mouse upar aane par */
+.partner-card:hover {
+  transform: scale(1.08);                   
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);   
+}
+
+/* Zoom hone par card kate nahi, is liye thori jagah */
+.partners-slider .slick-list { padding: 20px 0; }
+    
+    .partners-slider .slick-dots li.slick-active button:before {
+      color: #888888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="partners-section">
+
+    <h2>Our Partners</h2>
+
+    <!-- Slider shuru -->
+    <div class="partners-slider">
+
+      <div><div class="partner-card"><img src="images/brightminds.svg" alt="Bright Minds Academy"></div></div>
+      <div><div class="partner-card"><img src="images/eduspark.svg" alt="EduSpark"></div></div>
+      <div><div class="partner-card"><img src="images/futureskills.svg" alt="Future Skills Institute"></div></div>
+      <div><div class="partner-card"><img src="images/learnbridge.svg" alt="LearnBridge"></div></div>
+      <div><div class="partner-card"><img src="images/scholarhub.svg" alt="Scholar Hub"></div></div>
+      <div><div class="partner-card"><img src="images/campusconnect.svg" alt="Campus Connect"></div></div>
+      <div><div class="partner-card"><img src="images/techpath.svg" alt="TechPath"></div></div>
+      <div><div class="partner-card"><img src="images/globallearners.svg" alt="Global Learners"></div></div>
+
+    </div>
+   
+
+
+  </div>
+
+  <!-- 1. jQuery (sab se pehle) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- 2. Slick ki JS file (min.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+  <!-- 3. Hamari apni JS file (sab se aakhir mein) -->
+  <script src="partners.js"></script>
+
+</body>
+</html>
