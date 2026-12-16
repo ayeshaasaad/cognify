@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Form</title>
+
+  <!-- CSS (design) -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fbf8f3;
+      margin: 0;
+      padding: 30px;
+    }
+
+    
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    
+    .left  { flex: 1; min-width: 300px; }
+    .left h1 { font-size: 40px; }
+    .left ul { line-height: 2; padding-left: 20px; }
+
+    .schedule-box {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 15px;
+    }
+
+    /* Right side (form) */
+    .right {
+      flex: 1;
+      min-width: 300px;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: #e0b13b;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Error aur success ka design */
+    .error   { border: 1px solid red; }
+    .msg     { color: red; font-size: 12px; display: none; }
+    #success { color: green; display: none; margin-top: 10px; }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+<!-- 
+  LEFT SIDE  -->
+    <div class="left">
+      <p>TALK TO US</p>
+      <h1>A 20-minute call — that's all we need.</h1>
+      <p>Tell us about your school below. We will reply within one business day.</p>
+
+      <ul>
+        <li>Custom rollout plan within 48 hours</li>
+        <li>Pricing tailored to your student count</li>
+        <li>Onboarding assistance for teachers</li>
+      </ul>
+
+      <div class="schedule-box">
+        <b>Prefer to schedule directly?</b>
+        <p>Email help@cognify.com with two windows that suit you.</p>
+      </div>
+    </div>
+
+   <!-- RIGHT SIDE (FORM)  -->
+    <div class="right">
+      <form id="schoolForm">
+
+        <label>School name</label>
+        <input type="text" name="school" required>
+        <div class="msg">Please fill this field</div>
+
+        <label>Your role</label>
+        <select name="role" required>
+          <option value="">Select your role</option>
+          <option>Principal</option>
+          <option>Teacher</option>
+          <option>IT Head</option>
+        </select>
+        <div class="msg">Please fill this field</div>
+
+        <label>Your name</label>
+        <input type="text" name="name" required>
+        <div class="msg">Please fill this field</div>
+
+        <label>Work email</label>
+        <input type="email" name="email" required>
+        <div class="msg">Please fill this field</div>
+
+        <label>Phone (with country code)</label>
+        <input type="text" name="phone" required>
+        <div class="msg">Please fill this field</div>
+
+        <label>City</label>
+        <input type="text" name="city" required>
+        <div class="msg">Please fill this field</div>
+
+        <label>How many students?</label>
+        <select name="students" required>
+          <option value="">Select how many students?</option>
+          <option>Under 100</option>
+          <option>100 - 500</option>
+          <option>500 - 1000</option>
+          <option>1000+</option>
+        </select>
+        <div class="msg">Please fill this field</div>
+
+        <label>Anything else we should know? (optional)</label>
+        <textarea name="notes" rows="4"></textarea>
+
+        <button type="submit">Request a tailored plan</button>
+        <div id="success">Thank you! We will contact you soon.</div>
+
+      </form>
+    </div>
+
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <!-- Pehle jQuery, phir apni script.js -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
