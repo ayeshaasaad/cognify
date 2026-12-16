@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Cognify.css">
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="Cognify.html"><img src="Media Files/Cognify Logo with Spark Accents 2.png" alt="Cognify"></a>
+                </div>
+                <div class="navbar-content">
+                    <ul>
+                        <a href="Cognify.html"><li>Home</li></a>
+                        <a href="Courses.html"><li>Courses</li></a>
+                        <a href="Plans.html"><li>Plans</li></a>
+                        <a href="Plans.html#faq"><li>FAQs</li></a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- Courses top -->
+    <section class="courses-top">
+        <p class="courses-label">EXPLORE. LEARN. CREATE.</p>
+        <h1>
+            Your curiosity.
+            <span>Endless possibilities.</span>
+        </h1>
+        <p class="courses-intro">
+            Discover new passions, develop real-world skills
+            and learn at your own pace.
+        </p>
+
+<!-- Search Bar -->
+        <div class="course-search">
+            <img src="Media Files/Search Icon.png" alt="">
+
+            <input type="text" id="course-search"
+                placeholder="What do you want to learn?"
+                aria-label="Search courses">
+        </div>
+    </section>
+<!-- Courses top End-->
+
+<!-- Courses Main Section  -->
+<section class="courses-section">
+    <div class="course-filters">
+        <button class="filter-btn active" data-filter="all">
+            All courses
+        </button>
+        <button class="filter-btn" data-filter="ai">
+            Artificial Intelligence
+        </button>
+        <button class="filter-btn" data-filter="coding">
+            Coding
+        </button>
+        <button class="filter-btn" data-filter="robotics">
+            Robotics
+        </button>
+        <button class="filter-btn" data-filter="creative">
+            Creative Skills
+        </button>
+        <button class="filter-btn" data-filter="digital">
+            Digital Skills
+        </button>
+    </div>
+
+    <div class="courses-heading">
+        <h2>Discover your next <span>skill.</span></h2>
+        <p id="course-count">8 courses</p>
+    </div>
+
+<!-- Courses GRID -->
+    <div class="courses-grid">
+
+<!-- Course 1 -->
+        <div class="course-card" data-category="ai">
+            <img src="Media Files/AI course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">AI & TECHNOLOGY</span>
+                <h3>Artificial Intelligence</h3>
+                <div class="course-extra">
+                    <p>Discover how intelligent machines
+                       learn and solve problems.</p>
+                    <a href="Media Files/Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 2 -->
+        <div class="course-card" data-category="coding">
+            <img src="Media Files/Python course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">CODING</span>
+                <h3>Python Programming</h3>
+                <div class="course-extra">
+                    <p>Learn programming fundamentals
+                       and create your own projects.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 3 -->
+        <div class="course-card" data-category="robotics">
+            <img src="Media Files/Robotics course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">ROBOTICS</span>
+                <h3>Robotics</h3>
+                <div class="course-extra">
+                    <p>Explore how robots work, move
+                       and interact with the world.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 4 -->
+        <div class="course-card" data-category="coding">
+            <img src="Media Files/Web Development Course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">CODING</span>
+                <h3>Web Development</h3>
+                <div class="course-extra">
+                    <p>Design and build interactive websites
+                       using HTML, CSS and JavaScript.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 5 -->
+        <div class="course-card" data-category="creative">
+            <img src="Media Files/Graphic Design Course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">CREATIVE SKILLS</span>
+                <h3>Graphic Design</h3>
+                <div class="course-extra">
+                    <p>Bring your creative ideas to life
+                       through visual design.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 6 -->
+        <div class="course-card" data-category="coding">
+            <img src="Media Files/Game Development Course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">CODING</span>
+                <h3>Game Development</h3>
+                <div class="course-extra">
+                    <p>Turn your imagination into
+                       exciting interactive games.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 7 -->
+        <div class="course-card" data-category="digital">
+            <img src="Media Files/Digital Literacy Course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">DIGITAL SKILLS</span>
+                <h3>Digital Literacy</h3>
+                <div class="course-extra">
+                    <p>Develop essential skills for
+                       navigating the digital world.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- Course 8 -->
+        <div class="course-card" data-category="creative">
+            <img src="Media Files/Animation Course.jfif"
+                 class="course-image" alt="">
+            <div class="course-info">
+                <span class="course-category">CREATIVE SKILLS</span>
+                <h3>Animation</h3>
+                <div class="course-extra">
+                    <p>Bring characters and stories to life
+                       through movement and creativity.</p>
+                    <a href="Plans.html">
+                        <button class="explore-btn">        
+                            View subscription plans →
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <p id="no-courses">
+        No matching courses found. Try another search.
+    </p>
+</section>
+
+
+    <!-- Footer -->
+
+<footer class="footer">
+
+    <!-- Footer Heading -->
+
+    <div class="footer-heading">
+
+        <h2>
+            Learn today.
+            <span>Lead tomorrow.</span>
+        </h2>
+
+        <p>
+            Discover new skills, explore your potential
+            and build the confidence to thrive in an
+            ever-changing world.
+        </p>
+
+    </div>
+
+
+    <!-- Main Footer Content -->
+
+    <div class="footer-content">
+
+        <div class="footer-about">
+
+            <img src="Media Files/Cognify Logo with Radiant Accents.png"
+                 class="footer-logo" alt="Cognify">
+
+            <p>
+                Making learning accessible, engaging
+                and future-ready. Explore AI, coding,
+                robotics and beyond.
+            </p>
+
+            <h4>SHARE COGNIFY</h4>
+
+            <div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+
+                <a class="a2a_button_facebook"></a>
+
+                <a class="a2a_button_whatsapp"></a>
+
+                <a class="a2a_button_x"></a>
+
+                <a class="a2a_button_linkedin"></a>
+
+                <a class="a2a_dd"
+                href="https://www.addtoany.com/share"></a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h4>GET IN TOUCH</h4>
+
+            <div class="contact-item">
+                <h5>EMAIL</h5>
+                <p>support@cognify.example</p>
+            </div>
+
+            <div class="contact-item">
+                <h5>PHONE</h5>
+                <p>+92 XXX XXXXXXX</p>
+            </div>
+
+            <div class="contact-item">
+                <h5>OFFICE</h5>
+                <p>Karachi, Pakistan</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bottom Copyright Bar -->
+
+    <div class="footer-bottom">
+
+        <p>© 2026 Cognify. All rights reserved.</p>
+
+        <p>Learning has no limits.</p>
+
+    </div>
+
+</footer>
+
+
+<script async src="https://static.addtoany.com/menu/page.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+<script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+<script src="Cognify.js"></script>
+</body>
+</html>
